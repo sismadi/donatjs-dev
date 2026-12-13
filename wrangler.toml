@@ -1,0 +1,15 @@
+name = "donatjs-dev"
+main = "index.js"
+compatibility_date = "2026-12-01"
+routes = [{ pattern = "dev.donat.id", custom_domain = true }]
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "dev"
+database_id = "4669c114-d40a-4848-af8e-fdd7a8988a54"
+
+[observability]
+enabled = true
