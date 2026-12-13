@@ -1,8 +1,8 @@
 /* Konfigurasi Donat Dev (data saja). Dibaca kit DonatJS.
    Peran: admin, developer, client. Halaman Jasa dan Proyek ada di dev.js; halaman lain memakai kit. */
 var appInfo = {
-  "nama": "Donat Dev",
-  "organisasi": "Donat Dev",
+  "nama": "DonatJS Dev",
+  "organisasi": "DonatJS Dev",
   "deskripsi": "Manajer proyek dan jasa kustom aplikasi web.",
   "prefix": "donatdev",
   "login": true,
