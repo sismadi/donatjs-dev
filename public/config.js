@@ -78,9 +78,9 @@ var menuData = {
     "pesan": "pesan/kotak/masuk", "lap-rekap": "lap/rekap/semua"},
   "nav": [
     {"id":1,"parent_id":0,"slot":1,"nama":"Beranda","singkat":"Beranda","deskripsi":"","ikon":"house","url":"beranda"},
-    {"id":2,"parent_id":0,"slot":2,"nama":"Dashboard","singkat":"Dashboard","deskripsi":"Ringkasan","ikon":"menu","url":"dashboard"},
-    {"id":3,"parent_id":0,"slot":3,"nama":"Proyek","singkat":"Proyek","deskripsi":"Permintaan dan pengerjaan","ikon":"buku","url":"proyek"},
-    {"id":4,"parent_id":0,"slot":3,"nama":"Jasa","singkat":"Jasa","deskripsi":"Layanan developer","ikon":"cart","url":"jasa"},
+    {"id":2,"parent_id":0,"slot":3,"nama":"Dashboard","singkat":"Dashboard","deskripsi":"Ringkasan","ikon":"menu","url":"dashboard"},
+    {"id":3,"parent_id":0,"slot":2,"nama":"Proyek","singkat":"Proyek","deskripsi":"Permintaan dan pengerjaan","ikon":"buku","url":"proyek"},
+    {"id":4,"parent_id":0,"slot":4,"nama":"Jasa","singkat":"Jasa","deskripsi":"Layanan developer","ikon":"cart","url":"jasa"},
     {"id":5,"parent_id":0,"slot":4,"nama":"Kelola","singkat":"Kelola","deskripsi":"","ikon":"database","url":""},
     {"id":51,"parent_id":5,"nama":"Layanan","singkat":"Layanan","deskripsi":"","ikon":"","url":"m_layanan-m_layanan"},
     {"id":52,"parent_id":5,"nama":"Pengguna","singkat":"Pengguna","deskripsi":"","ikon":"","url":"m_pengguna-m_pengguna"},
